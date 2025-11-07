@@ -1,5 +1,5 @@
 job "web" {
-  datacenters = ["dc1="]
+  datacenters = ["dc1"]
 
   group "g" {
     count = 1
