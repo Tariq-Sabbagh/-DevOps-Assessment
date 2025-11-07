@@ -1,5 +1,5 @@
 job "web" {
-  datacenters = ["evulate-task-dc"]
+  datacenters = ["dc1="]
 
   group "g" {
     count = 1
