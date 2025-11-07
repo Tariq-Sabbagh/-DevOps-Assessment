@@ -13,17 +13,7 @@ job "web" {
       config {
         image = "nginx:alpine"
       }
-
-      service {
-        name = "web"
-        port = "http"
-        check {
-          type     = "http"
-          path     = "/"
-          interval = "5s"
-          timeout  = "2s"
-        }
-      }
+     
     }
   }
 }
