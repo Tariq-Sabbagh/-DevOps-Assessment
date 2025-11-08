@@ -18,7 +18,9 @@ consul {
 }
 
 vault {
+  enabled = true
   address = "http://127.0.0.1:8200"
-  token   = "hvs.CAESIHwkmvI5cMyQYDscv8I2rSjSO_Lpf3zF4640WclhKgF0Gh4KHGh2cy43dzVhZFRnTjNWUjh2QmFtbnFlMGZJaDU"
+  token   = "${VAULT_TOKEN_VALUE}"
 }
+
 
