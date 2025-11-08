@@ -12,8 +12,19 @@ job "web" {
       driver = "docker"
       config {
         image = "nginx:alpine"
+        ports = ["http"]
       }
-     
+
+      service {
+        name = "web"
+        port = "http"
+        check {
+          type     = "http"
+          path     = "/"
+          interval = "5s"
+          timeout  = "2s"
+        }
+      }
     }
   }
 }
