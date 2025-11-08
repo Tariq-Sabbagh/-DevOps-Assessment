@@ -1,14 +1,7 @@
-# Copyright (c) HashiCorp, Inc.
-# SPDX-License-Identifier: BUSL-1.1
-
-# Full configuration options can be found at https://developer.hashicorp.com/nomad/docs/configuration
-
-data_dir  = "/opt/nomad/data"
+data_dir  = "/home/$USER/nomad-data"
 bind_addr = "0.0.0.0"
 
 server {
-  # license_path is required for Nomad Enterprise as of Nomad v1.1.1+
-  #license_path = "/etc/nomad.d/license.hclic"
   enabled          = true
   bootstrap_expect = 1
 }
@@ -16,9 +9,10 @@ server {
 client {
   enabled = true
   servers = ["127.0.0.1"]
+  alloc_dir = "/home/$USER/nomad-data/alloc"
 }
 
 consul {
   address = "127.0.0.1:8500"
-  token   = "536a989a"
+  token   = "$NOMAD_CONSUL_TOKEN"
 }
