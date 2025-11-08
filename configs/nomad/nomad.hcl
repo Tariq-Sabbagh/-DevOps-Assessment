@@ -17,10 +17,10 @@ consul {
   token   = "$NOMAD_CONSUL_TOKEN"
 }
 
-# vault {
-#   enabled = true
-#   address = "http://127.0.0.1:8200"
-#   token   = "${VAULT_TOKEN_VALUE}"
-# }
+vault {
+  enabled    = true
+  address    = "http://127.0.0.1:8200"
+  token_file = "/home/${USER}/.config/nomad/vault.token"
+}
 
 
